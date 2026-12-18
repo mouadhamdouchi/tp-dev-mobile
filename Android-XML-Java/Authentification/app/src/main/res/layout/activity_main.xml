@@ -1,0 +1,57 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/page"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="28dp"
+        android:gravity="center_vertical"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="@string/connexion"
+            android:textSize="30sp"
+            android:textColor="#163D39"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/email"
+            style="@style/Champ"
+            android:hint="@string/email"
+            android:inputType="textEmailAddress"
+            android:autofillHints="emailAddress" />
+
+        <EditText
+            android:id="@+id/motDePasse"
+            style="@style/Champ"
+            android:hint="@string/mot_de_passe"
+            android:inputType="textPassword"
+            android:saveEnabled="false"
+            android:importantForAutofill="no" />
+
+        <Button
+            android:id="@+id/valider"
+            style="@style/Action"
+            android:text="@string/connecter" />
+
+        <Button
+            android:id="@+id/changer"
+            style="@style/Lien"
+            android:text="@string/creer" />
+
+        <TextView
+            android:id="@+id/message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:accessibilityLiveRegion="polite"
+            android:textColor="#11695E"
+            android:textSize="17sp" />
+    </LinearLayout>
+</ScrollView>

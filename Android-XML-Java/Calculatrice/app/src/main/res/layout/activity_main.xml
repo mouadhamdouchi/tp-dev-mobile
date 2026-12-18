@@ -1,0 +1,106 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/page"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/clavier"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="26sp"
+            android:textColor="#172842"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/mode"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/mode"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/calcul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="40dp"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="14dp"
+            android:gravity="end"
+            android:background="#182B47"
+            android:textColor="#C2D4F3"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/ecran"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="14dp"
+            android:paddingHorizontal="16dp"
+            android:gravity="end|center_vertical"
+            android:autoSizeTextType="uniform"
+            android:autoSizeMaxTextSize="38sp"
+            android:maxLines="1"
+            android:background="#182B47"
+            android:textColor="#FFFFFF"
+            android:text="@string/zero" />
+
+        <LinearLayout style="@style/Ligne"
+            android:id="@+id/science1" android:visibility="gone">
+            <Button style="@style/Fonction" android:text="@string/sinus" />
+            <Button style="@style/Fonction" android:text="@string/cosinus" />
+            <Button style="@style/Fonction" android:text="@string/tangente" />
+            <Button style="@style/Fonction" android:text="@string/racine" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Ligne"
+            android:id="@+id/science2" android:visibility="gone">
+            <Button style="@style/Fonction" android:text="@string/carre" />
+            <Button style="@style/Fonction" android:text="@string/puissance" />
+            <Button style="@style/Fonction" android:text="@string/log" />
+            <Button style="@style/Fonction" android:text="@string/ln" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Ligne">
+            <Button style="@style/Effacer" android:text="@string/effacer" />
+            <Button style="@style/Touche" android:text="@string/signe" />
+            <Button style="@style/Touche" android:text="@string/retour" />
+            <Button style="@style/Fonction" android:text="@string/diviser" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Ligne">
+            <Button style="@style/Touche" android:text="@string/sept" />
+            <Button style="@style/Touche" android:text="@string/huit" />
+            <Button style="@style/Touche" android:text="@string/neuf" />
+            <Button style="@style/Fonction" android:text="@string/multiplier" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Ligne">
+            <Button style="@style/Touche" android:text="@string/quatre" />
+            <Button style="@style/Touche" android:text="@string/cinq" />
+            <Button style="@style/Touche" android:text="@string/six" />
+            <Button style="@style/Fonction" android:text="@string/soustraire" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Ligne">
+            <Button style="@style/Touche" android:text="@string/un" />
+            <Button style="@style/Touche" android:text="@string/deux" />
+            <Button style="@style/Touche" android:text="@string/trois" />
+            <Button style="@style/Fonction" android:text="@string/ajouter" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Ligne">
+            <Button style="@style/Touche" android:text="@string/zero" android:layout_weight="2" />
+            <Button style="@style/Touche" android:text="@string/virgule" />
+            <Button style="@style/Egal" android:text="@string/egal" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

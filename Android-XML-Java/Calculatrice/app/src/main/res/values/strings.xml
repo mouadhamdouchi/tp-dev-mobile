@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Calculatrice</string>
+    <string name="mode">Mode scientifique (degrés)</string>
+    <string name="sinus">sin</string>
+    <string name="cosinus">cos</string>
+    <string name="tangente">tan</string>
+    <string name="racine">√</string>
+    <string name="carre">x²</string>
+    <string name="puissance">xʸ</string>
+    <string name="log">log</string>
+    <string name="ln">ln</string>
+    <string name="effacer">C</string>
+    <string name="signe">±</string>
+    <string name="retour">⌫</string>
+    <string name="diviser">÷</string>
+    <string name="sept">7</string>
+    <string name="huit">8</string>
+    <string name="neuf">9</string>
+    <string name="multiplier">×</string>
+    <string name="quatre">4</string>
+    <string name="cinq">5</string>
+    <string name="six">6</string>
+    <string name="soustraire">−</string>
+    <string name="un">1</string>
+    <string name="deux">2</string>
+    <string name="trois">3</string>
+    <string name="ajouter">+</string>
+    <string name="zero">0</string>
+    <string name="virgule">.</string>
+    <string name="egal">=</string>
+</resources>

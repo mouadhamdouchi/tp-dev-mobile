@@ -1,0 +1,34 @@
+<resources>
+    <style name="ThemeTP" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F4F7FB</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#2458C1</item>
+    </style>
+    <style name="Ligne">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+    <style name="Touche" parent="android:style/Widget.Material.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">62dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:backgroundTint">#FFFFFF</item>
+        <item name="android:textColor">#172842</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="Fonction" parent="Touche">
+        <item name="android:backgroundTint">#DFEBFF</item>
+        <item name="android:textColor">#1C51B4</item>
+    </style>
+    <style name="Effacer" parent="Touche">
+        <item name="android:backgroundTint">#FCE9ED</item>
+        <item name="android:textColor">#A71F30</item>
+    </style>
+    <style name="Egal" parent="Touche">
+        <item name="android:backgroundTint">#2458C1</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>
